@@ -1,11 +1,11 @@
 Welcome to the gn-standalone-mirror wiki!
 
-To submit your patch to Chromium
-
-Follow the steps at https://www.chromium.org/developers/contributing-code#TOC-Uploading-a-change-for-review.
+Notes to submit patch to Chromium as an external contributor
 
 
-In summary:
+1) Follow the steps at https://www.chromium.org/developers/contributing-code#TOC-Uploading-a-change-for-review.
+
+2) Summary
 
 a) Register as contributor following the "Legal stuff".
 
