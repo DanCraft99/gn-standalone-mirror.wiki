@@ -27,7 +27,7 @@ f) Running automated tests
 
 If you do not have commit right, the reviewer will be and need to be the one that triggers the test build run before that patch can be released to the Chromium source tree.
  
-f) Patch accepted and merged to Chromium
+f) Patch accepted and merged into Chromium source tree
 
 Ref:
 1) Do contribute your patch at https://groups.google.com/a/chromium.org/forum/#!topic/gn-dev/EJw9PehAIgc.
