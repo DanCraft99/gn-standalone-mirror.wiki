@@ -31,4 +31,5 @@ f) Patch accepted and merged into Chromium source tree
 
 Ref:
 1) Do contribute your patch at https://groups.google.com/a/chromium.org/forum/#!topic/gn-dev/EJw9PehAIgc.
-2) Chromium review process: update patch. https://groups.google.com/a/chromium.org/forum/#!topic/gn-dev/gsv9haov8fA
+2) Chromium review process: update patch at https://groups.google.com/a/chromium.org/forum/#!topic/gn-dev/gsv9haov8fA
+3) GN bootstrap patch at https://chromium-review.googlesource.com/c/chromium/src/+/611776
